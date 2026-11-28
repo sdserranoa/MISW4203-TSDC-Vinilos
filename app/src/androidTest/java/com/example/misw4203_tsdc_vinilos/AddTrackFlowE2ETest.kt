@@ -92,7 +92,7 @@ class AddTrackFlowE2ETest {
         composeTestRule.onNodeWithText("Buscando América").assertIsDisplayed()
 
         // 3. Hacer clic en "+ Agregar canción"
-        composeTestRule.onNodeWithText("+ Agregar canción").performClick()
+        composeTestRule.onNodeWithText("+ Agregar canción").performScrollTo().performClick()
 
         // 4. Formulario de asociación
         waitForText("Agregar Canción")
@@ -105,7 +105,7 @@ class AddTrackFlowE2ETest {
         composeTestRule.onNodeWithText("MM:SS (ej. 04:20)").performTextInput("5:05")
 
         // 6. Confirmar la asociación (Criterio 4)
-        composeTestRule.onNodeWithText("+ Asociar Canción").performClick()
+        composeTestRule.onNodeWithText("+ Asociar Canción").performScrollTo().performClick()
 
         // 7. Redirección al detalle del álbum con la canción asociada
         waitForText("Detalle de Álbum")
@@ -122,9 +122,9 @@ class AddTrackFlowE2ETest {
         waitForText("Detalle de Álbum")
 
         // 2. Ir a asociar canción y cancelar (Criterio 5)
-        composeTestRule.onNodeWithText("+ Agregar canción").performClick()
+        composeTestRule.onNodeWithText("+ Agregar canción").performScrollTo().performClick()
         waitForText("Agregar Canción")
-        composeTestRule.onNodeWithText("Cancelar").performClick()
+        composeTestRule.onNodeWithText("Cancelar").performScrollTo().performClick()
 
         // 3. Retorno al detalle del álbum sin modificaciones
         waitForText("Detalle de Álbum")
