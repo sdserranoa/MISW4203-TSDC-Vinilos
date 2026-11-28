@@ -57,6 +57,8 @@ class AddTrackScreenTest {
     fun formulario_muestraInformacionDelAlbumYCampos() {
         setContent(formState())
 
+        composeTestRule.onNodeWithText("Nueva Canción").assertIsDisplayed()
+        composeTestRule.onNodeWithText("Nuevo Álbum").assertDoesNotExist()
         composeTestRule.onNodeWithText("Agregar Canción").assertIsDisplayed()
         composeTestRule.onNodeWithText("Abbey Road").assertIsDisplayed()
         composeTestRule.onNodeWithText("Nombre de la canción *").assertIsDisplayed()

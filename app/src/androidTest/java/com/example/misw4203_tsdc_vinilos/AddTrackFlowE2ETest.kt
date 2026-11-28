@@ -96,6 +96,7 @@ class AddTrackFlowE2ETest {
 
         // 4. Formulario de asociación
         waitForText("Agregar Canción")
+        composeTestRule.onNodeWithText("Nueva Canción").assertIsDisplayed()
         composeTestRule.onNodeWithText("Agregar Canción").assertIsDisplayed()
         composeTestRule.onNodeWithText("Buscando América").assertIsDisplayed()
 
