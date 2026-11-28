@@ -215,7 +215,7 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 ## Instalación del APK
 
-El APK listo para instalar está como archivo adjunto del release del Sprint 2 en [Releases](https://github.com/sdserranoa/MISW4203-TSDC-Vinilos/releases). Requiere **Android 6.0 (API 23) o superior**.
+El APK listo para instalar es [`apk/vinilos-sprint3.apk`](apk/vinilos-sprint3.apk) (versión 3.0) y también está como archivo adjunto del release del Sprint 3 en [Releases](https://github.com/sdserranoa/MISW4203-TSDC-Vinilos/releases). Requiere **Android 6.0 (API 23) o superior**.
 
 > **Nota — versión mínima SDK 23:** la app está construida con Jetpack Compose, cuyas librerías actuales exigen como mínimo Android 6.0 (API 23); por eso no se instala en Android 5.x Lollipop. Los tutores del curso confirmaron que en apps con Jetpack Compose se puede usar SDK 23 como versión mínima.
 
@@ -251,7 +251,7 @@ Verifique que la API responde abriendo <http://localhost:3000/albums> en el nave
 **Emulador de Android Studio (Android 6.0 o superior):**
 
 ```bash
-adb install -r vinilos-sprint2.apk
+adb install -r vinilos-sprint3.apk
 ```
 
 También puede arrastrar el archivo APK sobre la ventana del emulador. No requiere configuración adicional.
@@ -263,14 +263,14 @@ También puede arrastrar el archivo APK sobre la ventana del emulador. No requie
 
    ```bash
    adb reverse tcp:3000 tcp:3000
-   adb install -r vinilos-sprint2.apk
+   adb install -r vinilos-sprint3.apk
    ```
 
 3. Abra **Vinilos**. Si desconecta el cable o reinicia `adb`, vuelva a ejecutar `adb reverse tcp:3000 tcp:3000`.
 
 > **Cómo encuentra la API:** el APK usa `http://127.0.0.1:3000/` y, si no responde, reintenta automáticamente con `http://10.0.2.2:3000/`. Así el mismo APK funciona en un teléfono conectado con `adb reverse` y en el emulador, donde `10.0.2.2` es el computador. Si la API no está disponible, la app muestra un mensaje de error con el botón **Reintentar**.
 
-El APK se generó con `./gradlew assembleDebug -Pvinilos.apiBaseUrl=http://127.0.0.1:3000/` (firmado con la clave de depuración) y se probó con instalación limpia en un Samsung Galaxy S24 FE con Android 16 y en un emulador Nexus 6P con Android 6.0.
+El APK se generó con `./gradlew assembleDebug -Pvinilos.apiBaseUrl=http://127.0.0.1:3000/` (firmado con la clave de depuración) y se probó con instalación limpia en un Samsung Galaxy S24 FE con Android 17 y en un emulador Nexus 6P con Android 6.0.
 
 ---
 
