@@ -182,7 +182,7 @@
     <string name="artist_featured_album">Álbum destacado: %1$s</string>
 
     <!-- HU08: Asociar tracks con un álbum -->
-    <string name="add_track_screen_title">Nuevo Álbum</string>
+    <string name="add_track_screen_title">Nueva Canción</string>
     <string name="add_track_dialog_title">Agregar Canción</string>
     <string name="add_track_close_description">Cerrar formulario</string>
     <string name="add_track_name_label">Nombre de la canción *</string>
